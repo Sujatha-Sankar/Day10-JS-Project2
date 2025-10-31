@@ -1,0 +1,31 @@
+body{
+    text-align: center;
+    background: rgb(70, 60, 218)
+}
+
+.board{
+    margin: 100px;
+    border: 2px solid rebeccapurple;
+    border-radius: 10px;
+    background-color: rgb(108, 108, 238);
+    box-shadow: 2px 2px 5px darkblue;
+    padding: 20px;
+    color: darkred;
+}
+
+.pressed{
+    h2{
+        color: red;
+    }
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 2px 2px 5px gray;
+    background-color: rgb(98, 135, 235);
+    color: yellow;
+    font-weight: bold;
+}
+
+#keyDisplay{
+    word-wrap: break-word;
+}
